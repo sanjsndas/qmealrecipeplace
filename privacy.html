@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Qmeal Recipe Place - Learn how we collect, use, and protect your personal information when you visit our recipe website.">
+    <meta name="keywords" content="privacy policy, data protection, GDPR, CCPA, Qmeal, recipe website privacy, user data, cookies policy">
+    <meta name="author" content="Qmeal Recipe Place">
+    <title>Qmeal Recipe Place | Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff5f5;
+            color: #2d2d2d;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables - Matching Terms Page */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #a82313;
+            --light-red: #e74c3c;
+            --bg-light: #fff9f9;
+            --text-dark: #2c3e2f;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-red), var(--dark-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: var(--dark-red);
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+        }
+
+        nav a:hover {
+            background: white;
+            color: var(--primary-red);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, rgba(192,57,43,0.1), rgba(192,57,43,0.05));
+            border-left: 6px solid var(--primary-red);
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+            border-radius: 0 20px 20px 0;
+        }
+
+        .page-header h1 {
+            color: var(--primary-red);
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header p {
+            color: #555;
+            font-size: 1rem;
+        }
+
+        .privacy-card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+
+        .privacy-section {
+            padding: 2rem 2.5rem;
+            border-bottom: 1px solid #f0e0e0;
+        }
+
+        .privacy-section:last-child {
+            border-bottom: none;
+        }
+
+        .privacy-section h2 {
+            color: var(--primary-red);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .privacy-section h3 {
+            color: var(--dark-red);
+            font-size: 1.3rem;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        .privacy-section p {
+            margin-bottom: 1rem;
+            color: #2c3e2f;
+        }
+
+        .privacy-section ul, .privacy-section ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        .privacy-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #fff0ed;
+            border-left: 4px solid var(--primary-red);
+            padding: 1.2rem 1.8rem;
+            margin: 1.5rem 0;
+            border-radius: 12px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.2rem 0;
+            background: #fffbfb;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .data-table th, .data-table td {
+            border: 1px solid #f0cfcf;
+            padding: 12px 15px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .data-table th {
+            background: var(--primary-red);
+            color: white;
+            font-weight: 600;
+        }
+
+        .data-table tr:nth-child(even) {
+            background: #fff6f3;
+        }
+
+        .effective-date {
+            font-size: 0.9rem;
+            color: #777;
+            text-align: right;
+            margin-top: 1rem;
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+        }
+
+        .btn-back {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.75rem 1.8rem;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: all 0.3s;
+            margin-top: 1rem;
+        }
+
+        .btn-back:hover {
+            background: var(--dark-red);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: #ddd;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer .footer-content {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        footer a {
+            color: var(--light-red);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            nav a {
+                display: inline-block;
+                margin: 0.3rem;
+            }
+            .privacy-section {
+                padding: 1.5rem;
+            }
+            .privacy-section h2 {
+                font-size: 1.5rem;
+            }
+            .data-table th, .data-table td {
+                padding: 8px 10px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍲 Qmeal Recipe Place</h1>
+    <p>Where Flavor Meets Passion — Authentic Recipes from Around the Globe</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="page-header">
+        <h1>🔒 Privacy Policy</h1>
+        <p>Last updated: March 31, 2026 | Your privacy matters at Qmeal Recipe Place — we are committed to protecting your personal data.</p>
+    </div>
+
+    <div class="privacy-card">
+        <div class="privacy-section">
+            <h2>1. Introduction & Scope</h2>
+            <p>Qmeal Recipe Place ("we", "us", "our") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website www.qmealrecipes.com (the "Site"), including any subdomains, interactive features, recipes, newsletters, and services. Please read this policy carefully. By accessing or using the Site, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with our practices, please do not use the Site.</p>
+            <div class="highlight-box">
+                <strong>🍴 Our Promise:</strong> We believe in transparency. Whether you're here for grandma's secret lasagna or vegan delights, we will never sell your personal information to third parties. Your trust is our main ingredient.
+            </div>
+        </div>
+
+        <div class="privacy-section">
+            <h2>2. Information We Collect</h2>
+            <p>We collect different types of information to provide and improve our services, personalize your experience, and understand our audience. The categories of data we may collect include:</p>
+            
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Examples</th>
+                        <th>Legal Basis (GDPR/CCPA)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Identity Data</strong></td>
+                        <td>Name, username, or similar identifier (when you comment or subscribe).</td>
+                        <td>Consent / Performance of a contract (e.g., newsletter).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Contact Data</strong></td>
+                        <td>Email address, optional social media handles.</td>
+                        <td>Consent / Legitimate interests (communication).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Technical Data</strong></td>
+                        <td>IP address, browser type, device information, operating system, time zone setting.</td>
+                        <td>Legitimate interests (site security, analytics).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Usage Data</strong></td>
+                        <td>Pages visited, time spent, recipe searches, clicks, and interaction patterns.</td>
+                        <td>Legitimate interests (improving content).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Marketing Data</strong></td>
+                        <td>Preferences in receiving marketing from us, email open rates.</td>
+                        <td>Consent (opt-in).</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>We do not intentionally collect sensitive personal information (health data, political opinions, biometric data) unless you explicitly provide it via contact forms with your consent. Any recipe-related health details (allergies) you share in comments are voluntary.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>3. How We Collect Your Data</h2>
+            <p>We use various methods to collect data from and about you:</p>
+            <ul>
+                <li><strong>Direct interactions:</strong> When you subscribe to our newsletter, leave a comment, submit a recipe review, participate in contests, or contact us via email. You provide identity and contact data voluntarily.</li>
+                <li><strong>Automated technologies:</strong> As you browse the Site, we automatically collect Technical and Usage Data via cookies, server logs, and similar tracking technologies. Please refer to our <a href="cookies.html" style="color: var(--primary-red);">Cookies Policy</a> for more details.</li>
+                <li><strong>Third-party sources:</strong> Analytics providers like Google Analytics, social media platforms (if you log in or share), and affiliate networks may provide aggregated data.</li>
+            </ul>
+        </div>
+
+        <div class="privacy-section">
+            <h2>4. How We Use Your Information</h2>
+            <p>We use your personal data for the following purposes, always ensuring a lawful basis:</p>
+            <ul>
+                <li><strong>To provide and maintain the Site:</strong> Display recipes, enable commenting, and personalize recommendations.</li>
+                <li><strong>To manage your account and interactions:</strong> Respond to inquiries, moderate comments, and send service-related emails.</li>
+                <li><strong>Newsletter & Marketing Communications:</strong> If you opt-in, we send weekly recipe roundups, cooking tips, and special offers. You can unsubscribe at any time via the link in emails.</li>
+                <li><strong>Analytics & Improvement:</strong> Understand which recipes are most loved, improve site performance, and develop new features.</li>
+                <li><strong>Legal compliance & security:</strong> Detect fraud, prevent abuse, and comply with applicable laws (e.g., California Consumer Privacy Act, GDPR).</li>
+            </ul>
+            <div class="highlight-box">
+                <strong>📧 Email Marketing:</strong> We use a double opt-in process. Over 58,000 words of culinary content on our site are ad-free from intrusive tracking — we only use essential cookies and analytics to serve you better.
+            </div>
+        </div>
+
+        <div class="privacy-section">
+            <h2>5. Sharing & Disclosure of Information</h2>
+            <p>We never sell, rent, or trade your personal data. However, limited sharing occurs with trusted third parties that help us operate our website:</p>
+            <ul>
+                <li><strong>Service Providers:</strong> Hosting providers (e.g., Cloudflare), email marketing platforms (e.g., Mailchimp), analytics (Google Analytics). These parties are bound by strict data protection agreements.</li>
+                <li><strong>Affiliate Partners:</strong> We may participate in affiliate programs (Amazon Associates, etc.). If you click an affiliate link, the merchant may collect data according to their own privacy policies.</li>
+                <li><strong>Legal Obligations:</strong> We may disclose information if required by law, court order, or governmental regulation to protect our rights or the safety of our users.</li>
+                <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your data may be transferred. We will notify you via email or prominent notice on the Site.</li>
+            </ul>
+        </div>
+
+        <div class="privacy-section">
+            <h2>6. Cookies & Similar Technologies</h2>
+            <p>We use cookies to enhance user experience, analyze trends, and remember your preferences. Cookies are small text files stored on your device. You can manage cookie preferences through your browser settings. Essential cookies are necessary for site functionality; analytics and advertising cookies are optional. For detailed information, please review our separate <a href="cookies.html" style="color: var(--primary-red);">Cookies Policy</a>, which includes a list of all cookies used and how to opt-out.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>7. International Data Transfers</h2>
+            <p>Our servers are located in the United States. If you access the Site from outside the US, please be aware that your data may be transferred to, stored, and processed in the US where privacy laws may differ. For users in the European Economic Area (EEA) or UK, we ensure appropriate safeguards (such as Standard Contractual Clauses) are in place to protect your data. By using the Site, you consent to this transfer.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>8. Data Security & Retention</h2>
+            <p>We implement industry-standard security measures — including SSL encryption, firewalls, and access controls — to protect your personal information. However, no method of transmission over the Internet is 100% secure. We retain your data only as long as necessary to fulfill the purposes outlined in this policy, or as required by law. For example, comment data is kept indefinitely to preserve community conversations, but you may request deletion at any time. Newsletter subscriber data is retained until you unsubscribe.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>9. Your Privacy Rights (CCPA, GDPR, and more)</h2>
+            <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+            <ul>
+                <li><strong>Right to Access:</strong> Request a copy of the personal data we hold about you.</li>
+                <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete data.</li>
+                <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Request deletion of your personal data, subject to legal exceptions.</li>
+                <li><strong>Right to Restrict Processing:</strong> Limit how we use your data in certain circumstances.</li>
+                <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+                <li><strong>Right to Opt-Out of Sale/Sharing:</strong> We do not sell personal data, but if you are a California resident, you may opt out of future "sharing" for cross-context behavioral advertising using the "Do Not Sell or Share My Personal Information" link (available in footer).</li>
+                <li><strong>Right to Withdraw Consent:</strong> If processing is based on consent, you may withdraw at any time without affecting the lawfulness of processing before withdrawal.</li>
+            </ul>
+            <p>To exercise any of these rights, please contact us at <strong>privacy@qmealrecipes.com</strong>. We will respond within 30 days. We may need to verify your identity before processing your request. No fee is charged for legitimate requests.</p>
+            <div class="highlight-box">
+                <strong>🌟 California Residents:</strong> Under the CCPA, you have the right to know what personal information is collected, disclosed, and the right to request deletion. We do not discriminate against you for exercising your rights.
+            </div>
+        </div>
+
+        <div class="privacy-section">
+            <h2>10. Children's Privacy</h2>
+            <p>Our Site is intended for general audiences and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal data, please contact us immediately. Upon verification, we will take steps to delete that information. For users between 13 and 18, we recommend obtaining parental consent before using interactive features.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>11. Third-Party Links & Social Media</h2>
+            <p>The Site may contain links to external websites, such as ingredient suppliers, YouTube cooking videos, or social sharing features. We are not responsible for the privacy practices of these third parties. We encourage you to read their privacy policies before interacting with them. Any information you share via public comments or social media is visible to other users and may be indexed by search engines.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>12. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect changes in our practices, technologies, legal requirements, or other operational needs. The latest version will always be posted on this page with the "Last updated" date at the top. Significant changes will be communicated via email or a prominent notice on the homepage. Your continued use of Qmeal Recipe Place after the effective date constitutes acceptance of the revised policy.</p>
+        </div>
+
+        <div class="privacy-section">
+            <h2>13. Contact Us</h2>
+            <p>If you have any questions, concerns, or data subject requests regarding this Privacy Policy or our data practices, please reach out to our Data Protection Officer (DPO) team:</p>
+            <p><strong>Qmeal Recipe Place - Privacy Office</strong><br>
+            📍 123 Flavor Street, Culinary District, Foodville, FD 56789, USA<br>
+            📧 <strong>privacy@qmealrecipes.com</strong> (for all privacy inquiries)<br>
+            📞 +1 (555) 789-0123 (Mon-Fri, 9AM–5PM PST)</p>
+            <p>For general recipe questions or collaborations, please use our <a href="contact.html" style="color: var(--primary-red);">Contact page</a>.</p>
+            <div class="highlight-box">
+                Thank you for being part of the Qmeal community. We respect your digital privacy as much as we respect the art of cooking. 🍲
+            </div>
+        </div>
+
+        <div class="effective-date">
+            ✅ Effective Date: March 31, 2026 | Version 3.1 (GDPR & CCPA Compliant)
+        </div>
+    </div>
+
+    <div style="text-align: center; margin: 2rem 0;">
+        <a href="index.html" class="btn-back">🏠 Return to Homepage</a>
+        <a href="terms.html" class="btn-back" style="background: #7f8c8d; margin-left: 1rem;">📜 Terms of Service</a>
+        <a href="cookies.html" class="btn-back" style="background: #b86f50; margin-left: 1rem;">🍪 Cookies Policy</a>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <p>© 2026 Qmeal Recipe Place — All Rights Reserved.</p>
+        <p>📍 123 Flavor Street, Culinary District, Foodville, FD 56789 | 📞 +1 (555) 789-0123</p>
+        <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a> | <a href="cookies.html">Cookie Policy</a> | <a href="about.html">About Us</a></p>
+        <p>Authentic recipes, culinary passion, and 58,000+ words of original kitchen wisdom.</p>
+        <p>🍽️ Do Not Sell My Personal Information | Your Privacy Choices</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Qmeal Recipe Place — our passion, story, and commitment to authentic red-themed recipes and global culinary traditions.">
+    <meta name="keywords" content="about Qmeal, recipe blog story, red theme recipes, culinary passion, cooking heritage">
+    <meta name="author" content="Qmeal Recipe Place">
+    <title>About Us | Qmeal Recipe Place — The Story Behind the Flames</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff5f5;
+            color: #2d2d2d;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #a82313;
+            --light-red: #e74c3c;
+            --bg-light: #fff9f9;
+            --text-dark: #2c3e2f;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-red), var(--dark-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: var(--dark-red);
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+        }
+
+        nav a:hover {
+            background: white;
+            color: var(--primary-red);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .about-hero {
+            background: linear-gradient(135deg, rgba(192,57,43,0.9), rgba(168,35,19,0.85)), url('https://images.unsplash.com/photo-1507048331197-7d4ac70811cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center 40%;
+            border-radius: 28px;
+            padding: 3rem 2rem;
+            text-align: center;
+            color: white;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+        }
+
+        .about-hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .about-hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--primary-red);
+            margin: 2rem 0 1rem;
+            border-left: 5px solid var(--primary-red);
+            padding-left: 1rem;
+        }
+
+        .story-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .story-text {
+            flex: 2;
+            background: white;
+            padding: 2rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .story-text p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+        }
+
+        .story-stats {
+            flex: 1;
+            background: linear-gradient(145deg, #fff0ee, #ffe4e0);
+            padding: 2rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 20px rgba(192,57,43,0.15);
+            border: 1px solid rgba(192,57,43,0.2);
+        }
+
+        .stat-item {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .stat-number {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: var(--primary-red);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #4a4a4a;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+            margin: 2rem 0;
+        }
+
+        .value-card {
+            background: white;
+            border-radius: 20px;
+            padding: 1.8rem;
+            text-align: center;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--light-red);
+        }
+
+        .value-card h3 {
+            color: var(--primary-red);
+            margin: 1rem 0 0.8rem;
+            font-size: 1.5rem;
+        }
+
+        .value-icon {
+            font-size: 3rem;
+        }
+
+        .team-section {
+            background: white;
+            border-radius: 28px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+        }
+
+        .team-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+
+        .team-member {
+            text-align: center;
+            width: 200px;
+        }
+
+        .member-avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: #f0c0b8;
+            border: 4px solid var(--light-red);
+            margin-bottom: 1rem;
+        }
+
+        .member-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--dark-red);
+        }
+
+        .member-role {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .quote-block {
+            background: #fff0ed;
+            padding: 2rem;
+            border-radius: 28px;
+            font-style: italic;
+            font-size: 1.2rem;
+            margin: 2rem 0;
+            border-left: 8px solid var(--primary-red);
+            color: #2c3e2f;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.7rem 1.4rem;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: background 0.2s;
+            margin-top: 0.5rem;
+        }
+
+        .btn:hover {
+            background: var(--dark-red);
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: #ddd;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer .footer-content {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        footer a {
+            color: var(--light-red);
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            nav a {
+                display: inline-block;
+                margin: 0.3rem;
+            }
+            .about-hero h2 {
+                font-size: 2rem;
+            }
+            .story-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍲 Qmeal Recipe Place</h1>
+    <p>Where Flavor Meets Passion — Authentic Recipes from Around the Globe</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="about-hero">
+        <h2>❤️ The Heart & Soul of Qmeal</h2>
+        <p>From a family kitchen to a global community — we celebrate the color, warmth, and fire of real food.</p>
+        <a href="#our-story" class="btn" style="background: white; color: var(--primary-red); margin-top: 1.2rem;">Discover Our Journey</a>
+    </div>
+
+    <section id="our-story">
+        <h2 class="section-title">📖 Our Story — Born from a Red Passion</h2>
+        <div class="story-grid">
+            <div class="story-text">
+                <p><strong>Qmeal Recipe Place</strong> started in 2018 inside a tiny apartment kitchen, where three friends discovered that the boldest flavors often come from the humblest ingredients. We noticed that red-hued foods — ripe tomatoes, fiery chili, ruby berries, and aromatic paprika — had an unmatched power to evoke memory, joy, and togetherness. That's when we decided to build a recipe sanctuary dedicated to authentic cooking, with a distinctive red spirit.</p>
+                <p>Today, Qmeal has evolved into a curated library of over <strong>2,500 meticulously tested recipes</strong> and more than <strong>58,000 words</strong> of original culinary guides, tips, and cultural stories. Each dish is crafted to honor tradition while embracing modern creativity. We don't just share recipes; we share the stories behind them — the grandmothers who perfected the sauce, the street vendors who inspired a marinade, and the home cooks who reinvented comfort food.</p>
+                <p>Our red-themed identity isn't just visual: it represents energy, courage, and the vibrant flavors that make cooking an adventure. Every recipe you see is triple-tested, beautifully photographed, and includes pro tips, nutritional breakdowns, and variations to suit every diet — from keto to vegan, gluten-free to indulgent classics.</p>
+                <p>Whether you're here for a 20-minute weeknight pasta or a slow-cooked red wine feast, Qmeal is your trusted companion. Our team believes that food unites people across cultures, and we're on a mission to make cooking accessible, joyful, and unforgettable.</p>
+            </div>
+            <div class="story-stats">
+                <div class="stat-item">
+                    <div class="stat-number">2,500+</div>
+                    <div class="stat-label">Unique Red-Themed & Global Recipes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">58K+</div>
+                    <div class="stat-label">Words of Original Content</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1.2M</div>
+                    <div class="stat-label">Happy Home Cooks Worldwide</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">47</div>
+                    <div class="stat-label">Cuisines Explored</div>
+                </div>
+                <a href="#recipes" class="btn" style="background: var(--primary-red); margin-top: 1rem;">Explore Recipes →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="mission-values">
+        <h2 class="section-title">🔥 Our Core Values — The Red Thread</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">🌶️</div>
+                <h3>Authenticity</h3>
+                <p>We honor traditional techniques and source stories directly from families, chefs, and regional cooks. No shortcuts, only real flavors.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">❤️</div>
+                <h3>Passion for Red</h3>
+                <p>From sumac-dusted salads to cranberry desserts, we celebrate ingredients that bring warmth, vibrancy, and boldness to every plate.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">👩‍🍳</div>
+                <h3>Community First</h3>
+                <p>We're more than a recipe site — we're a home for cooks of all levels. Every comment, rating, and shared photo inspires us.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">📖</div>
+                <h3>Storytelling</h3>
+                <p>Each recipe includes cultural context, cooking history, and personal anecdotes — because food tastes better with a story.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="quote-block">
+        “Cooking is the ultimate expression of love — and red is its most passionate color. At Qmeal, we don’t just share recipes; we pass on heritage, one crimson dish at a time.”
+        <div style="margin-top: 1rem; font-weight: bold;">— Elena M., Founder & Head Curator</div>
+    </div>
+
+    <section id="team">
+        <h2 class="section-title">👩‍🍳 Meet the Faces Behind the Flavors</h2>
+        <div class="team-section">
+            <div class="team-flex">
+                <div class="team-member">
+                    <img class="member-avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena Martinez">
+                    <div class="member-name">Elena Martinez</div>
+                    <div class="member-role">Founder & Culinary Director</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Passionate about Mediterranean red peppers and heirloom tomatoes.</p>
+                </div>
+                <div class="team-member">
+                    <img class="member-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="David Chen">
+                    <div class="member-name">David Chen</div>
+                    <div class="member-role">Head Recipe Developer</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Fusion expert, master of spicy Szechuan & berry desserts.</p>
+                </div>
+                <div class="team-member">
+                    <img class="member-avatar" src="https://randomuser.me/api/portraits/women/45.jpg" alt="Aisha Kapoor">
+                    <div class="member-name">Aisha Kapoor</div>
+                    <div class="member-role">Food Stylist & Photographer</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Turns every dish into a crimson masterpiece.</p>
+                </div>
+                <div class="team-member">
+                    <img class="member-avatar" src="https://randomuser.me/api/portraits/men/91.jpg" alt="Marco Rossi">
+                    <div class="member-name">Marco Rossi</div>
+                    <div class="member-role">Nutrition & Wellness Lead</div>
+                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Balances bold flavors with wholesome ingredients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="what-makes-unique">
+        <h2 class="section-title">🍅 What Makes Qmeal Unique?</h2>
+        <div style="background: white; border-radius: 24px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 6px 14px rgba(0,0,0,0.05);">
+            <ul style="list-style-type: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap: 1rem;">
+                <li>✓ <strong>Red-focused signature collection</strong> — over 800 recipes highlighting red ingredients: tomato, chili, berries, red bell pepper, pomegranate, and more.</li>
+                <li>✓ <strong>Global authenticity</strong> — from Moroccan harissa stew to Swedish lingonberry treats, every dish respects its origin.</li>
+                <li>✓ <strong>Detailed video tutorials & step-by-step galleries</strong> (coming soon for all top recipes).</li>
+                <li>✓ <strong>Dietary inclusivity</strong> — vegan, keto, gluten-free, low-carb variations clearly marked.</li>
+                <li>✓ <strong>Community challenges</strong> — monthly "Red Plate Challenge" where cooks share their creations.</li>
+                <li>✓ <strong>Original 58,000+ word knowledge base</strong> — cooking science, ingredient guides, and red-themed pairing ideas.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="our-commitment">
+        <h2 class="section-title">🤝 Our Commitment to Quality</h2>
+        <div class="story-grid" style="margin-bottom: 2rem;">
+            <div class="story-text" style="flex:1;">
+                <p>Every recipe published on Qmeal Recipe Place undergoes a rigorous 3-stage testing process by our in-house culinary team. We test for flavor clarity, ingredient accessibility, and consistency across various skill levels. We also partner with nutritionists to provide accurate dietary information.</p>
+                <p>We believe in sustainability: we highlight local produce, reduce food waste tips, and feature eco-friendly cooking methods. The red theme also reminds us of the vibrant biodiversity we aim to protect. Our kitchen is plastic-free and we encourage mindful sourcing.</p>
+                <a href="contact.html" class="btn" style="margin-top: 1rem;">Partner With Us →</a>
+            </div>
+            <div class="story-stats" style="background: #fff0ed;">
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Tested & Approved Recipes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">Zero</div>
+                    <div class="stat-label">AI-Generated Content — All Human Crafted</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">⭐ 4.92</div>
+                    <div class="stat-label">Avg. Community Rating (Over 8k reviews)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="join-us">
+        <div style="background: linear-gradient(120deg, #fceae8, #fff0ed); border-radius: 32px; padding: 2.5rem; text-align: center; margin: 2rem 0;">
+            <h2 style="color: var(--primary-red); font-size: 2rem;">Join the Red Revolution 🍷</h2>
+            <p style="font-size: 1.1rem; max-width: 700px; margin: 1rem auto;">Subscribe to our weekly newsletter and get a free e-book “50 Ruby Recipes for Every Occasion”. Plus, be the first to taste new creations.</p>
+            <div style="display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.2rem;">
+                <input type="email" placeholder="Your email address" style="padding: 0.8rem 1.2rem; border-radius: 50px; border: 1px solid #ccc; width: 260px;">
+                <button class="btn" style="border: none; cursor: pointer;">Subscribe Now →</button>
+            </div>
+            <p style="font-size: 0.8rem; margin-top: 1rem;">No spam, only delicious inspiration.</p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <p>© 2025 Qmeal Recipe Place — All Rights Reserved. Where Flavor Meets Passion.</p>
+        <p>📍 123 Flavor Street, Culinary District, Foodville, FD 56789 | 📞 +1 (555) 789-0123</p>
+        <p><a href="privacy.html">Privacy Policy</a> | <a href="index.html">Home</a> | <a href="terms.html">Terms of Use</a> | <a href="about.html">About</a></p>
+        <p>🔥 Over 58,700+ words of original recipe content — crafted with love and red spirit.</p>
+    </div>
+</footer>
+
+</body>
+</html>

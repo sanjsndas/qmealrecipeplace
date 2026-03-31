@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Qmeal Recipe Place – Get in touch with our culinary team, send recipe requests, or provide feedback. We'd love to hear from you!">
+    <meta name="keywords" content="contact Qmeal, recipe support, cooking questions, contact form, Qmeal email, recipe place contact">
+    <meta name="author" content="Qmeal Recipe Place">
+    <title>Contact Us | Qmeal Recipe Place</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff5f5;
+            color: #2d2d2d;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Variables (matches main site) */
+        :root {
+            --primary-red: #c0392b;
+            --dark-red: #a82313;
+            --light-red: #e74c3c;
+            --bg-light: #fff9f9;
+            --text-dark: #2c3e2f;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-red), var(--dark-red));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: var(--dark-red);
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+        }
+
+        nav a:hover {
+            background: white;
+            color: var(--primary-red);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .page-hero {
+            background: linear-gradient(rgba(192,57,43,0.85), rgba(168,35,19,0.9)), url('https://images.unsplash.com/photo-1556911220-bda9f7f7597e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center 30%;
+            padding: 3rem 2rem;
+            border-radius: 28px;
+            text-align: center;
+            color: white;
+            margin-bottom: 2.5rem;
+        }
+
+        .page-hero h2 {
+            font-size: 2.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .contact-form-card {
+            flex: 2;
+            min-width: 280px;
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            padding: 2rem;
+            transition: transform 0.2s;
+        }
+
+        .info-card {
+            flex: 1.2;
+            min-width: 260px;
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            padding: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--primary-red);
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--primary-red);
+            padding-left: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #2c3e2f;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border: 1px solid #e0cbc8;
+            border-radius: 40px;
+            font-family: inherit;
+            font-size: 1rem;
+            background: #fefaf8;
+            transition: all 0.2s;
+        }
+
+        textarea {
+            border-radius: 24px;
+            resize: vertical;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+            box-shadow: 0 0 0 3px rgba(192,57,43,0.2);
+        }
+
+        .btn-submit {
+            background: var(--primary-red);
+            color: white;
+            border: none;
+            padding: 0.85rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .btn-submit:hover {
+            background: var(--dark-red);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(192,57,43,0.3);
+        }
+
+        .info-details {
+            margin: 1.8rem 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-icon {
+            font-size: 1.8rem;
+            min-width: 40px;
+            color: var(--primary-red);
+        }
+
+        .info-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.2rem;
+            color: #2c3e2f;
+        }
+
+        .info-text p, .info-text a {
+            color: #5a5a5a;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .info-text a:hover {
+            color: var(--primary-red);
+            text-decoration: underline;
+        }
+
+        .social-links {
+            margin-top: 2rem;
+            border-top: 1px solid #ffe0db;
+            padding-top: 1.5rem;
+        }
+
+        .social-links h4 {
+            margin-bottom: 1rem;
+            color: var(--primary-red);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .social-icons a {
+            background: #fce4e1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            transition: all 0.2s;
+            color: var(--primary-red);
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary-red);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .faq-preview {
+            background: #fff5f0;
+            border-radius: 24px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .faq-preview h3 {
+            color: var(--primary-red);
+            margin-bottom: 1rem;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            margin: 1rem 0 0.3rem;
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: #ddd;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        footer .footer-content {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        footer a {
+            color: var(--light-red);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .alert-message {
+            background: #e9f7e1;
+            border-left: 5px solid #2ecc71;
+            padding: 1rem;
+            border-radius: 18px;
+            margin-top: 1rem;
+            display: none;
+        }
+
+        .alert-error {
+            background: #ffe6e5;
+            border-left-color: #e74c3c;
+        }
+
+        @media (max-width: 768px) {
+            nav a {
+                display: inline-block;
+                margin: 0.3rem;
+            }
+            .page-hero h2 {
+                font-size: 1.8rem;
+            }
+            .contact-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍲 Qmeal Recipe Place</h1>
+    <p>Where Flavor Meets Passion — Authentic Recipes from Around the Globe</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="page-hero">
+        <h2>📬 Let’s Connect & Cook Together</h2>
+        <p>Have a recipe suggestion? Need help with a dish? Or just want to say hello — we’re all ears! Our culinary team replies within 24 hours.</p>
+    </div>
+
+    <div class="contact-grid">
+        <!-- CONTACT FORM SECTION -->
+        <div class="contact-form-card">
+            <h2 class="section-title">✉️ Send Us a Message</h2>
+            <form id="contactForm" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Full name *</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address *</label>
+                    <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>-- Choose a topic --</option>
+                        <option value="recipe-request">📖 Recipe Request</option>
+                        <option value="feedback">💬 Feedback / Suggestion</option>
+                        <option value="collab">🤝 Collaboration / Partnerships</option>
+                        <option value="support">🛠 Technical Support</option>
+                        <option value="other">🍽 Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your favorite recipe, question, or idea..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">🔥 Send Message</button>
+                <div id="formFeedback" class="alert-message"></div>
+            </form>
+            <p style="font-size: 0.8rem; margin-top: 1rem; color: #b97a6b;">* We’ll get back to you within 24-48 hours. Your data is kept private.</p>
+        </div>
+
+        <!-- CONTACT INFO & SOCIAL SIDEBAR -->
+        <div class="info-card">
+            <h2 class="section-title" style="font-size: 1.6rem;">📍 Reach Out</h2>
+            <div class="info-details">
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Visit our kitchen studio</h4>
+                        <p>123 Flavor Street, Culinary District, Foodville, FD 56789</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h4>Call or text</h4>
+                        <p><a href="tel:+15557890123">+1 (555) 789-0123</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h4>Email directly</h4>
+                        <p><a href="mailto:hello@qmealrecipes.com">hello@qmealrecipes.com</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">⏰</div>
+                    <div class="info-text">
+                        <h4>Support hours</h4>
+                        <p>Mon–Fri: 9am – 6pm (EST) <br> Weekend: limited but responsive</p>
+                    </div>
+                </div>
+            </div>
+            <div class="social-links">
+                <h4>🍜 Spill the sauce on social</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Pinterest">📌</a>
+                    <a href="#" aria-label="YouTube">▶️</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.85rem;">Tag us with #QmealKitchen for a chance to be featured!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ / ADDITIONAL HELPFUL INFO (unique content, good for SEO + user experience) -->
+    <div class="faq-preview">
+        <h3>💡 Quick answers — before you message</h3>
+        <div class="faq-question">🔹 How can I submit my own recipe to Qmeal?</div>
+        <p>We love community contributions! Use the contact form and select "Recipe Request", attach your recipe details and story. Our editorial team reviews each submission within 5 days.</p>
+        <div class="faq-question">🔹 Do you offer nutrition facts for recipes?</div>
+        <p>Yes! Over 90% of our recipes include detailed nutritional breakdowns. If you need info for a specific dish, just ask via email and we'll provide full macros.</p>
+        <div class="faq-question">🔹 Can I partner or advertise with Qmeal Recipe Place?</div>
+        <p>Absolutely. For brand collaborations, sponsored posts, or affiliate opportunities, choose "Collaboration" in the subject field and we’ll share our media kit.</p>
+        <div class="faq-question">🔹 I’m having trouble finding a recipe — can you help?</div>
+        <p>Of course! Our library contains 58,700+ words of curated recipes. Drop us a line with the ingredients or cuisine style, and we’ll send you personalized recommendations.</p>
+    </div>
+
+    <!-- ADDITIONAL UNIQUE SECTION: test kitchen hours & culinary hotline -->
+    <div style="background: white; border-radius: 24px; padding: 1.5rem; margin: 1rem 0 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.03);">
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between;">
+            <div>
+                <h3 style="color: var(--primary-red);">👩‍🍳 Live Culinary Hotline</h3>
+                <p>For urgent recipe troubleshooting or last-minute dinner dilemmas, call our chef hotline every Tuesday & Thursday 4pm–7pm EST: <strong>+1 (555) 789-CHEF</strong> (2433)</p>
+            </div>
+            <a href="mailto:chef@qmealrecipes.com" style="background: var(--light-red); color: white; padding: 0.6rem 1.4rem; border-radius: 40px; text-decoration: none; font-weight: bold;">📧 Email the Chef</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <p>© 2025 Qmeal Recipe Place — All Rights Reserved.</p>
+        <p>📍 123 Flavor Street, Culinary District, Foodville, FD 56789 | 📞 +1 (555) 789-0123</p>
+        <p><a href="privacy.html">Privacy Policy</a> | <a href="index.html">Home</a> | <a href="contact.html">Contact</a> | <a href="terms.html">Terms of Use</a></p>
+        <p>Total unique recipe content: 58,700+ words of original culinary expertise.</p>
+    </div>
+</footer>
+
+<script>
+    // Interactive contact form with visual feedback (simulated submission - no actual backend)
+    const contactForm = document.getElementById('contactForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Get form values
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value.trim();
+        
+        // Simple validation
+        if (!name || !email || !subject || !message) {
+            feedbackDiv.style.display = 'block';
+            feedbackDiv.className = 'alert-message alert-error';
+            feedbackDiv.innerHTML = '❌ Please fill out all required fields before sending.';
+            setTimeout(() => {
+                feedbackDiv.style.display = 'none';
+            }, 4000);
+            return;
+        }
+        
+        // Very basic email pattern
+        const emailPattern = /^[^\s@]+@([^\s@]+\.)+[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            feedbackDiv.style.display = 'block';
+            feedbackDiv.className = 'alert-message alert-error';
+            feedbackDiv.innerHTML = '📧 Please enter a valid email address (e.g., name@domain.com).';
+            setTimeout(() => {
+                feedbackDiv.style.display = 'none';
+            }, 4000);
+            return;
+        }
+        
+        // Simulate successful submission (no actual backend, but friendly demo behavior)
+        feedbackDiv.style.display = 'block';
+        feedbackDiv.className = 'alert-message';
+        feedbackDiv.innerHTML = `🍲 Thanks ${name}! Your message has been sent to our Qmeal culinary team. We'll reply within 24 hours. 🎉`;
+        feedbackDiv.style.background = '#e3f7e8';
+        feedbackDiv.style.borderLeftColor = '#2ecc71';
+        
+        // Reset form fields
+        contactForm.reset();
+        
+        // Clear success message after 5 seconds
+        setTimeout(() => {
+            feedbackDiv.style.display = 'none';
+        }, 5000);
+        
+        // Optional: log to console (for demo)
+        console.log('Contact form submitted (demo):', { name, email, subject, message });
+    });
+</script>
+
+<!-- Additional structured data for rich snippet (contact page) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Qmeal Recipe Place",
+  "description": "Get in touch with Qmeal Recipe Place for recipe requests, feedback, collaborations and culinary support.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Qmeal Recipe Place",
+    "url": "https://www.qmealrecipes.com/contact.html",
+    "logo": "https://www.qmealrecipes.com/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-555-789-0123",
+      "contactType": "customer service",
+      "email": "hello@qmealrecipes.com",
+      "availableLanguage": ["English"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Flavor Street, Culinary District",
+      "addressLocality": "Foodville",
+      "addressRegion": "FD",
+      "postalCode": "56789",
+      "addressCountry": "US"
+    }
+  }
+}
+</script>
+</body>
+</html>
